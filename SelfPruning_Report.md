@@ -48,7 +48,7 @@ Gradient descent subtracts this, always nudging `s_ij` **negative** → `σ(s_ij
 
 ## 3. Gate Value Distribution — Best Model (λ = 1e-4)
 
-![Gate Distribution](gate_distribution_actual.png)
+![Gate Distribution](https://github.com/HarnoorKaur812/Self_PruningNN/blob/main/Gate%20Distribution.png)
 
 **What the plot shows:**
 
